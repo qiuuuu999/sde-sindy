@@ -1,0 +1,15 @@
+system,target,form,estimator,dt_lo,dt_hi,range,n_dt,slope_true_support,slope_full_library
+double_well,drift,strong,FD1,0.003,0.3,order-2 range of strong FD2,15,0.8398966078095876,0.7550673517810227
+double_well,drift,strong,FD2,0.003,0.3,order-2 range of strong FD2,15,1.6109561325341732,0.7615912102163307
+double_well,drift,strong,Trap,0.003,0.3,order-2 range of strong FD2,15,1.5701942455493638,0.4329901626125115
+double_well,drift,weak,WF1,0.003,0.3,order-2 range of strong FD2,15,0.9635064224475074,0.21617336088476377
+double_well,drift,weak,WF2,0.003,0.3,order-2 range of strong FD2,15,1.354476103604681,0.20591481265352934
+double_well,drift,weak,WTr,0.003,0.3,order-2 range of strong FD2,15,1.0240056300738398,-0.010847623887002639
+double_well,diff,strong,DS,0.1,0.3,no order-2 range: 4 coarsest dt,4,0.6433509137624925,0.9147876863160753
+double_well,diff,strong,FD1,0.1,0.3,no order-2 range: 4 coarsest dt,4,0.1812045262004597,0.891362186961293
+double_well,diff,strong,FD2,0.1,0.3,no order-2 range: 4 coarsest dt,4,0.6534833858855678,0.6744858283051757
+double_well,diff,strong,Trap,0.1,0.3,no order-2 range: 4 coarsest dt,4,0.7319639783377235,1.4122972716614097
+double_well,diff,weak,WDS,0.1,0.3,no order-2 range: 4 coarsest dt,4,0.7959931361434467,1.1095793182439904
+double_well,diff,weak,WF1,0.1,0.3,no order-2 range: 4 coarsest dt,4,0.6390292845254412,0.9300196933210342
+double_well,diff,weak,WF2,0.1,0.3,no order-2 range: 4 coarsest dt,4,1.8081745636120656,0.8205632610468595
+double_well,diff,weak,WTr,0.1,0.3,no order-2 range: 4 coarsest dt,4,1.1089417885771187,1.2109225234817276

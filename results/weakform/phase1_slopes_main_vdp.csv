@@ -1,0 +1,15 @@
+system,target,form,estimator,dt_lo,dt_hi,range,n_dt,slope_true_support,slope_full_library
+vdp,drift,strong,FD1,0.01,0.1,order-2 range of strong FD2,8,1.0528144351844497,0.8921222464406127
+vdp,drift,strong,FD2,0.01,0.1,order-2 range of strong FD2,8,1.6621685259518806,0.7828671469426417
+vdp,drift,strong,Trap,0.01,0.1,order-2 range of strong FD2,8,1.241422335153826,0.48522009608799643
+vdp,drift,weak,WF1,0.01,0.1,order-2 range of strong FD2,8,1.1473458485724113,0.5372583164376994
+vdp,drift,weak,WF2,0.01,0.1,order-2 range of strong FD2,8,1.4114277464320046,0.3288014621028894
+vdp,drift,weak,WTr,0.01,0.1,order-2 range of strong FD2,8,0.941272984933333,0.1925092484691267
+vdp,diff,strong,DS,0.002,0.1,order-2 range of strong FD2,13,0.9616490881026039,0.7817623165680587
+vdp,diff,strong,FD1,0.002,0.1,order-2 range of strong FD2,13,1.023447003555881,0.9252478303277185
+vdp,diff,strong,FD2,0.002,0.1,order-2 range of strong FD2,13,1.6663420206241497,1.3613613766806514
+vdp,diff,strong,Trap,0.002,0.1,order-2 range of strong FD2,13,0.9860253142329907,0.37166654750680106
+vdp,diff,weak,WDS,0.002,0.1,order-2 range of strong FD2,13,1.006150339066231,0.8609271721559653
+vdp,diff,weak,WF1,0.002,0.1,order-2 range of strong FD2,13,1.0278843058319935,0.963149362978877
+vdp,diff,weak,WF2,0.002,0.1,order-2 range of strong FD2,13,1.5260340234319154,1.2940321890190531
+vdp,diff,weak,WTr,0.002,0.1,order-2 range of strong FD2,13,0.6987474686068347,0.48816646845218886
